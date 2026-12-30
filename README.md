@@ -4,8 +4,6 @@
 
 I build backend services and document workflows that use language models. My work covers API design, data validation, human review and the engineering that lets a batch recover when a provider fails.
 
-Valenciennes, France · Open to full-time roles in France and Belgium
-
 [Portfolio](https://yurri775.github.io) · [CV (PDF)](https://yurri775.github.io/assets/cv/CV_Ayoub_Amrani.pdf) · [LinkedIn](https://www.linkedin.com/in/ayoub-amrani-773b0714b)
 
 ## Production experience
