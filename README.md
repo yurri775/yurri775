@@ -1,8 +1,8 @@
 # Ayoub Amrani
 
-**Software Engineer · Applied AI, Python Backend & Data Pipelines**
+**Software Engineer · Backend, Full Stack & Applied AI**
 
-I build backend services and document workflows that use language models. My work covers API design, data validation, human review and the engineering that lets a batch recover when a provider fails.
+I build backend services, full-stack applications and document workflows that use language models. My stack includes C, C++, Java, JavaScript and Python. My work covers API design, data validation, human review and batch recovery when a provider fails.
 
 [Portfolio](https://yurri775.github.io) · [CV (PDF)](https://yurri775.github.io/assets/cv/CV_Ayoub_Amrani.pdf) · [LinkedIn](https://www.linkedin.com/in/ayoub-amrani-773b0714b)
 
@@ -29,7 +29,7 @@ I build backend services and document workflows that use language models. My wor
 
 | Area | Technologies and practices |
 | --- | --- |
-| **Languages** | Python, Java, SQL, TypeScript, JavaScript |
+| **Languages** | C, C++, Java, JavaScript, Python, TypeScript, SQL |
 | **Backend** | FastAPI, Pydantic, SQLAlchemy, Alembic, Spring Boot, JPA, Odoo, Node.js, REST APIs, JWT, OAuth 2.0 |
 | **Applied AI** | Claude API, LangGraph, LangChain, RAG, MCP, Qdrant, pgvector, n8n, document extraction and OCR, output validation, evaluation, retries and fallbacks |
 | **Data** | PostgreSQL, PostGIS, MySQL, Oracle, MongoDB, Airflow, dbt, pandas, NumPy, scikit-learn, Power BI |
