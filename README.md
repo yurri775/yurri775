@@ -1,64 +1,46 @@
-### Hi, I'm Ayoub 👋
+# Ayoub Amrani
 
-🌐 **Portfolio: [yurri775.github.io](https://yurri775.github.io)** · [LinkedIn](https://www.linkedin.com/in/ayoub-amrani-773b0714b) · [CV (PDF)](https://yurri775.github.io/assets/cv/CV_Ayoub_Amrani.pdf)
+**Software Engineer · Applied AI, Python Backend & Data Pipelines**
 
-**Software engineer: LLM pipelines and agents, Python back-end, production operations.**\
-MSc in Computer Science (TNSID), INSA Hauts-de-France, 2024 – 2026 · Azure AZ-900 · Google Cloud Digital Leader · Cisco NDG Linux Essentials\
-📍 Valenciennes, France · available now for full-time roles (France & Belgium)
+I build backend services and document workflows that use language models. My work covers API design, data validation, human review and the engineering that lets a batch recover when a provider fails.
 
-I build systems where a language model does real work at scale, and the engineering around it
-keeps the output correct: retries and fallbacks, validation with targeted repair, cost and
-latency journals, human review before anything ships.
+Valenciennes, France · Open to full-time roles in France and Belgium
 
----
+[Portfolio](https://yurri775.github.io) · [CV (PDF)](https://yurri775.github.io/assets/cv/CV_Ayoub_Amrani.pdf) · [LinkedIn](https://www.linkedin.com/in/ayoub-amrani-773b0714b)
 
-#### Open source
+## Production experience
 
-| Project | What it is |
-|---|---|
-| [**guardloop**](https://github.com/yurri775/guardloop) | Harness for production LLM pipelines: retries and model fallback, rule-based validation with targeted repair, cost journal, resumable batches |
-| [**spec2diagram**](https://github.com/yurri775/spec2diagram) | Clean diagrams from a small JSON spec, rendered as SVG or as editable PowerPoint shapes |
-| [**doc2video**](https://github.com/yurri775/doc2video) | Markdown document to narrated lesson video: slides, voice-over, synchronised subtitles |
+**StockData / IDC Academy · Software Engineering Intern · 2026**
 
-The three fit together: a model plans the content inside **guardloop**'s guardrails,
-**spec2diagram** draws the diagrams, **doc2video** turns the lesson into a video.
+- Took responsibility for the technical delivery of an **Odoo 17 e-learning platform**, shipped over **13 sprints** and deployed to production.
+- Built and operated a **Python content pipeline** covering PowerPoint extraction, slide and narration generation, subtitles and checks against source material. The pipeline supported the publication of **1,000+ video lessons across 11 certification tracks**.
+- Operated the platform on **Linux with Docker and Nginx**, handling deployments, backups and login rate limits.
 
-#### Final-year internship · StockData, for IDC Academy (2026)
+## Selected projects
 
-In charge of the technical delivery of an e-learning platform and of the pipeline that
-produces its content, with regular reviews of each delivery by my tutor.
+| Project | What I built |
+| --- | --- |
+| [**Operations Hub**](https://github.com/yurri775/operations-hub) | A B2B support application with case triage, PDF extraction, human review and SLA tracking. FastAPI, PostgreSQL/pgvector and Next.js. The [case study](https://github.com/yurri775/operations-hub/blob/main/docs/08-project-management/case-study-customer-request.md) traces a customer claim from BPMN and requirements through acceptance tests. |
+| [**Guardloop**](https://github.com/yurri775/guardloop) | A Python library for reliable LLM batches. It handles retries, model fallback, targeted output repair and restart from saved results. The [offline example](https://github.com/yurri775/guardloop/blob/master/examples/lesson_slides.py) reproduces these failure modes without an API key. |
+| [**France Weather Intelligence**](https://github.com/yurri775/france-weather-intelligence) | An end-to-end data pipeline for 20 French cities. Python ingestion, Airflow orchestration, dbt transformations and PostgreSQL. The dashboard exposes data freshness, and the test suite covers upstream failure and recovery. |
+| [**Maroc en balade**](https://github.com/yurri775/maroc-en-balade) | A multilingual map built with Java 21, Spring Boot, PostgreSQL/PostGIS, Angular and MapLibre. It covers place search, offline map assets and keyboard navigation. |
 
-- **Learning platform**: a gamified e-learning platform built on Odoo 17 (Python), shipped in
-  13 sprints and put into production.
-- **Content pipeline**: AI-assisted video-course production (Claude models, Python): PPTX
-  extraction, image description and sorting, slides and narration, text-to-speech, editing,
-  and an automated check that flags anything not in the sources. **Over 1,000 video lessons**
-  published across 11 certification tracks; about 9,000 figures audited for licences.
-- **Production**: server operations on Ubuntu with Docker and Nginx: deployments, backups,
-  rate-limited login.
+**More open source work.** [spec2diagram](https://github.com/yurri775/spec2diagram) turns JSON into SVG or editable PowerPoint shapes. [doc2video](https://github.com/yurri775/doc2video) turns Markdown into narrated lessons with timed subtitles. [RAG over your docs](https://github.com/yurri775/rag-over-your-docs) exposes document retrieval and answers with citations over MCP.
 
-*That code belongs to the client and stays private. The open-source repositories above are
-independent rewrites of the techniques; happy to walk through the rest in an interview.*
+## Technical skills
 
-#### Other projects
+| Area | Technologies and practices |
+| --- | --- |
+| **Languages** | Python, Java, SQL, TypeScript, JavaScript |
+| **Backend** | FastAPI, Pydantic, SQLAlchemy, Alembic, Spring Boot, JPA, Odoo, Node.js, REST APIs, JWT, OAuth 2.0 |
+| **Applied AI** | Claude API, LangGraph, LangChain, RAG, MCP, Qdrant, pgvector, n8n, document extraction and OCR, output validation, evaluation, retries and fallbacks |
+| **Data** | PostgreSQL, PostGIS, MySQL, Oracle, MongoDB, Airflow, dbt, pandas, NumPy, scikit-learn, Power BI |
+| **Frontend** | React, Next.js, Angular, React Native, MapLibre |
+| **Delivery and testing** | Linux, Docker Compose, Nginx, Git, GitHub Actions, pytest, Playwright, integration tests, deployments and backups |
+| **Business analysis** | BPMN, requirements, prioritised backlog, SLA design, acceptance criteria and user acceptance testing |
 
-| Project | What it is |
-|---|---|
-| [**prospect-qualifier**](https://github.com/yurri775/prospect-qualifier) | Lead-qualification agent: n8n workflows, LLM, RAG on Qdrant, HubSpot sync |
-| [**rag**](https://github.com/yurri775/rag) | Five RAG pipelines in n8n, side by side, from basic vector search to contextual retrieval with re-ranking |
-| [**palapi-pal-default**](https://github.com/yurri775/palapi-pal-default) | REST API in Java / Spring Boot + PostgreSQL, multi-stage Docker build, security-scanned |
-| [**test-mately**](https://github.com/yurri775/test-mately) | Real-time collaborative task manager: Node.js, Socket.io, MongoDB, React Native |
-| [**MAYA**](https://github.com/yurri775/MAYA) | Research project: face morphing, biometric vulnerability and membership-inference attacks |
-| [**nurse-rostering-vns**](https://github.com/yurri775/nurse-rostering-vns) | Nurse rostering solved with a Variable Neighbourhood Search metaheuristic |
+## Education and certifications
 
-#### Stack
-
-**Languages**: Python, Java, SQL, JavaScript\
-**LLM & data**: Claude models, LangGraph, LangChain, RAG, Qdrant, n8n · Pandas, NumPy, scikit-learn, Power BI · PostgreSQL, MySQL, Oracle, MongoDB\
-**Back-end & web**: Odoo 17, Spring Boot, React, Node.js, REST APIs, JWT / OAuth2\
-**Ops**: Docker, Nginx, Linux (Ubuntu), Git, GitHub Actions, Playwright · Azure AZ-900, Google Cloud Digital Leader
-
----
-
-[Portfolio](https://yurri775.github.io) · [LinkedIn](https://www.linkedin.com/in/ayoub-amrani-773b0714b) · amraniayoub846@gmail.com\
-*Français et arabe natifs · English C1*
+- **MSc in Computer Science (TNSID)**, INSA Hauts-de-France, 2024–2026
+- **Microsoft Certified Azure Fundamentals (AZ-900)** · **Google Cloud Digital Leader** · **Cisco NDG Linux Essentials**
+- **Languages** · French and Arabic (native), English (C1)
